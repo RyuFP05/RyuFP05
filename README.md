@@ -49,14 +49,14 @@ Sou o **龍 | RYŪ**. Construo sistemas, automatizo processos e transformo ideia
 
 ---
 
-## 🐍 A cobrinha das contribuições
+## 🐉 Contribuições
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RyuFP05/RyuFP05/output/github-contribution-grid-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RyuFP05/RyuFP05/output/github-contribution-grid-snake.svg"/>
-  <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/RyuFP05/RyuFP05/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribuições" src="https://raw.githubusercontent.com/RyuFP05/RyuFP05/output/github-contribution-grid-snake.svg"/>
 </picture>
 
 </div>
