@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d0221,50:3a0ca3,100:f72585&text=AHSOKA&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Ahsoka%20%E2%80%A2%20Tecnologia%20%7C%20Anime%20%7C%20Cinema&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d0221,50:3a0ca3,100:f72585&text=%E9%BE%8D%20RY%C5%AA&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=%E9%BE%8D%20%7C%20RY%C5%AA%20%E2%80%A2%20Tecnologia%20%7C%20Anime%20%7C%20Cinema&descAlignY=58&descSize=18" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=F72585&center=true&vCenter=true&width=720&lines=Que+a+For%C3%A7a+esteja+com+voc%C3%AA;Transformando+ideias+em+c%C3%B3digo;Anime%2C+filmes+e+tecnologia;Sempre+aprendendo+algo+novo" alt="Typing SVG"/>
 
@@ -17,7 +17,7 @@
 
 > *"Eu sou mais do que aparento ser."* — Ahsoka Tano
 
-Sou o **Ahsoka**, apaixonado por tecnologia, universos de ficção e boas histórias. Curto explorar o mundo da **T.I.**, criar projetos, automatizar o que der e aprender na prática — um commit de cada vez.
+Sou o **龍 | RYŪ**, apaixonado por tecnologia, universos de ficção e boas histórias. Curto explorar o mundo da **T.I.**, criar projetos, automatizar o que der e aprender na prática — um commit de cada vez.
 
 - 💻 Explorando desenvolvimento web e automações
 - 🎌 Fã de anime e cultura geek
