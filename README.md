@@ -5,8 +5,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=F72585&center=true&vCenter=true&width=720&lines=Que+a+For%C3%A7a+esteja+com+voc%C3%AA;Transformando+ideias+em+c%C3%B3digo;Anime%2C+filmes+e+tecnologia;Sempre+aprendendo+algo+novo" alt="Typing SVG"/>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=gabrielfp05&label=Visitantes&color=f72585&style=flat-square" alt="Visitantes"/>
-  <img src="https://img.shields.io/github/followers/gabrielfp05?label=Seguidores&color=3a0ca3&style=flat-square" alt="Seguidores"/>
+  <img src="https://komarev.com/ghpvc/?username=AhsokaFP05&label=Visitantes&color=f72585&style=flat-square" alt="Visitantes"/>
+  <img src="https://img.shields.io/github/followers/AhsokaFP05?label=Seguidores&color=3a0ca3&style=flat-square" alt="Seguidores"/>
 </p>
 
 </div>
@@ -40,10 +40,10 @@ Sou o **Ahsoka**, apaixonado por tecnologia, universos de ficção e boas histó
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=gabrielfp05&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d0221&title_color=f72585&icon_color=4cc9f0&text_color=ffffff" alt="Estatísticas do GitHub"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielfp05&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d0221&title_color=f72585&text_color=ffffff" alt="Linguagens mais usadas"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=AhsokaFP05&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d0221&title_color=f72585&icon_color=4cc9f0&text_color=ffffff" alt="Estatísticas do GitHub"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhsokaFP05&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d0221&title_color=f72585&text_color=ffffff" alt="Linguagens mais usadas"/>
 
-<img src="https://streak-stats.demolab.com/?user=gabrielfp05&theme=tokyonight&hide_border=true&background=0d0221&ring=f72585&fire=f72585&currStreakLabel=4cc9f0" alt="Sequência de contribuições"/>
+<img src="https://streak-stats.demolab.com/?user=AhsokaFP05&theme=tokyonight&hide_border=true&background=0d0221&ring=f72585&fire=f72585&currStreakLabel=4cc9f0" alt="Sequência de contribuições"/>
 
 </div>
 
@@ -54,9 +54,9 @@ Sou o **Ahsoka**, apaixonado por tecnologia, universos de ficção e boas histó
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gabrielfp05/gabrielfp05/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gabrielfp05/gabrielfp05/output/github-contribution-grid-snake.svg"/>
-  <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/gabrielfp05/gabrielfp05/output/github-contribution-grid-snake.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AhsokaFP05/AhsokaFP05/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AhsokaFP05/AhsokaFP05/output/github-contribution-grid-snake.svg"/>
+  <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/AhsokaFP05/AhsokaFP05/output/github-contribution-grid-snake.svg"/>
 </picture>
 
 </div>
