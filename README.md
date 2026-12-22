@@ -13,12 +13,6 @@
 
 ---
 
-## 🌌 Sobre mim
-
-> *龍 — o dragão não pede permissão. Ele desperta.*
-
-Sou o **龍 | RYŪ**. Construo sistemas, automatizo processos e transformo ideia em produto funcionando — direto, sem enrolação, um commit de cada vez.
-
 - 💻 Desenvolvimento web e sistemas sob medida
 - ⚙️ Automação e integração de ferramentas
 - 🐉 Disciplina, foco e evolução constante
@@ -48,8 +42,6 @@ Sou o **龍 | RYŪ**. Construo sistemas, automatizo processos e transformo ideia
 </div>
 
 ---
-
-## 🐉 Contribuições
 
 <div align="center">
 
